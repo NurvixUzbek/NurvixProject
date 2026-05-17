@@ -1,0 +1,2 @@
+# NurvixProject
+ERKAKLAR KOʻCHIRMAYDI!
